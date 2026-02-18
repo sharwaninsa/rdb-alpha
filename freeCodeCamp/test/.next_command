@@ -179,3 +179,4 @@ mv lato.ttf website
 clear
 cd website
 mv lato.ttf fonts
+mv menlo.otf fonts
