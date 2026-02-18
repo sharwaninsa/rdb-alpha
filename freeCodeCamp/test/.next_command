@@ -182,3 +182,5 @@ mv lato.ttf fonts
 mv menlo.otf fonts
 find
 mkdir client
+clear
+mkdir client/src
