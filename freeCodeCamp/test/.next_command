@@ -152,3 +152,7 @@ ls --color=auto
 mv roboto.font roboto.woff
 clear
 ls --color=auto
+list
+clear
+mv lato.font lato.woff
+mv lato.woff lato.ttf
