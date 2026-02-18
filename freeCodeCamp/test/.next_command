@@ -253,3 +253,5 @@ rmdir icons
 cd ../../
 mkdir client/assets/icons
 mv CodeAlly.svg client/assets/icons
+clear
+find
