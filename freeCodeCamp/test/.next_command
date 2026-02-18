@@ -92,3 +92,7 @@ ls --color=auto
 touch index.js
 touch .gitignore
 ls --color=auto
+__vsc_prompt_cmd_original
+cleaer
+clear
+ls --color=auto --help
