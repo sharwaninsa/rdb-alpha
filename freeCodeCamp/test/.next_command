@@ -328,3 +328,4 @@ find toms-website
 clear
 find website-boilerplate
 clear
+echo goodbye terminal
