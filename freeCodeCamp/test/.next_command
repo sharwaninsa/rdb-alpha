@@ -257,3 +257,5 @@ clear
 find
 mv CodeRoad.svg client/assets/icons
 mv freeCodeCamp.svg client/assets/icons
+clear
+find
