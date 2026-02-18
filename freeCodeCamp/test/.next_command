@@ -236,3 +236,5 @@ find -name footer.jpg
 find -name footer.jpeg
 mv .images/footer.jpeg client/assets/images
 mv images/footer.jpeg client/assets/images
+clear
+find
