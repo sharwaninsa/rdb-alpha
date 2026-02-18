@@ -315,3 +315,5 @@ more README.md
 cd ../
 clear
 ls --color=auto
+mv website website-boilderplate
+mv website-boilderplate website-boilerplate
