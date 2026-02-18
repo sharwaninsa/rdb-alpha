@@ -111,3 +111,4 @@ touch lato.font
 touch menlo.font
 clear
 ls --color=auto
+touch CodeAlly.svg
