@@ -98,3 +98,7 @@ clear
 ls --color=auto --help
 ls --color=auto --all
 cd .
+cd ..
+cd website
+touch background.jp
+touch background.jpg
