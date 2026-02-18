@@ -293,3 +293,5 @@ ls --color=auto
 find
 rm --help
 rm -r fonts
+clear
+ls --color=auto
