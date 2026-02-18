@@ -298,3 +298,7 @@ ls --color=auto
 touch package.json
 touch server.js
 touch README.md
+clear
+rm codeRoad.svg
+clear
+ls --color=auto
