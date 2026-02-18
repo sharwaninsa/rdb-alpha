@@ -238,3 +238,6 @@ mv .images/footer.jpeg client/assets/images
 mv images/footer.jpeg client/assets/images
 clear
 find
+__vsc_prompt_cmd_original
+rmdir imafges
+rmdir images
