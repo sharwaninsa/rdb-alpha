@@ -125,3 +125,10 @@ __vsc_prompt_cmd_original
 clear
 cd images
 ls --color=auto
+..
+../
+clear
+../
+cclear
+clear
+cd ../
