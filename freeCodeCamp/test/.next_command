@@ -158,3 +158,5 @@ mv lato.font lato.woff
 mv lato.woff lato.ttf
 mv menlo.font menlo.ttf
 mv menlo.ttf menlo.otf
+clear
+ls --color=auto
