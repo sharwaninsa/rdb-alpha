@@ -62,3 +62,4 @@ ls --color=auto -l node_modules
 ls --color=auto -l
 has
 cd has
+ls --color=auto
