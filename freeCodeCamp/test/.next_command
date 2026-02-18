@@ -207,3 +207,7 @@ mkdir assets
 __vsc_prompt_cmd_original
 __vsc_prompt_cmd_original
 cd assets
+mkdir iimages
+rm iimages
+rm -rf iimages
+mkdir images
