@@ -161,3 +161,4 @@ mv menlo.ttf menlo.otf
 clear
 ls --color=auto
 mkdir fonts
+ls --color=auto
