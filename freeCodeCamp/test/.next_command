@@ -213,3 +213,4 @@ rm -rf iimages
 mkdir images
 clear
 cd images
+touch background.jpg
