@@ -260,3 +260,28 @@ mv freeCodeCamp.svg client/assets/icons
 clear
 find
 mkdir client/assets/fonts
+touch roboto-bold.woff client/assets/fonts
+rm client/assets/fonts/roboto-bold.woff
+cd client/assets/fonts
+ls --color=auto
+cd ../../
+cd ../
+touch client/assets/fonts roboto-bold.woff
+cd client/assets/fonts
+ls --color=auto
+cd ../../
+cd ../
+cd client/assets/fonts
+touch roboto-bold.woff
+ls --color=auto
+rm rrrm rrrm
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+rm roboto-bold.woff
+cd ../../../
+touch roboto-bold.woff client/assets/fonts
+find -name roboto
+find -name robodo.woff
+find images
+clear
+touch client/assets/fonts/roboto-bold.woff
