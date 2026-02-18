@@ -215,3 +215,11 @@ clear
 cd images
 touch background.jpg
 cd ../../../
+clear
+ls --color=auto
+cp codeAlly.svg client/src/assets
+cp CodeAlly.svg client/src/assets
+cp CodeRoad.svg client/src/assets
+cp freeCodeCamp.svg client/src/assets
+clear
+cd images
