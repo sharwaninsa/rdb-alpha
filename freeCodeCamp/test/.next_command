@@ -124,3 +124,4 @@ cp background.jpg images
 __vsc_prompt_cmd_original
 clear
 cd images
+ls --color=auto
