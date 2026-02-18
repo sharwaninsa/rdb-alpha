@@ -164,3 +164,18 @@ mkdir fonts
 ls --color=auto
 mv roboto.woff fonts
 find
+clear
+ls --color=auto
+mv lato.ttf images
+ls --color=auto
+mv ./images/lato.ttf ../
+ls --color=auto
+cd images
+ls --color=auto
+cd ../
+cd ../
+ls --color=auto
+mv lato.ttf website
+clear
+cd website
+mv lato.ttf fonts
