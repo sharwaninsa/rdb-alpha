@@ -132,3 +132,4 @@ clear
 cclear
 clear
 cd ../
+ls --color=auto
