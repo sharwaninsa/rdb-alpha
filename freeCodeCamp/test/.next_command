@@ -204,3 +204,6 @@ find
 cd client
 __vsc_prompt_cmd_original
 mkdir assets
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+cd assets
