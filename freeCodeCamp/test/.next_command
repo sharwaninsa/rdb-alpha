@@ -317,3 +317,5 @@ clear
 ls --color=auto
 mv website website-boilderplate
 mv website-boilderplate website-boilerplate
+clear
+ls --color=auto
