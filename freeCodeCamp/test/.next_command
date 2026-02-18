@@ -211,3 +211,5 @@ mkdir iimages
 rm iimages
 rm -rf iimages
 mkdir images
+clear
+cd images
