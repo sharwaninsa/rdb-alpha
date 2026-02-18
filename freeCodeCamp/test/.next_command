@@ -96,3 +96,4 @@ __vsc_prompt_cmd_original
 cleaer
 clear
 ls --color=auto --help
+ls --color=auto --all
