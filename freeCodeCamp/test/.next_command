@@ -321,3 +321,4 @@ clear
 ls --color=auto
 copy --help
 cp --help
+cp -r website-boilerplate toms-website
