@@ -291,3 +291,4 @@ touch client/assets/fonts/lato-bold.ttf
 touch client/assets/fonts/lato-light.ttf
 ls --color=auto
 find
+rm --help
