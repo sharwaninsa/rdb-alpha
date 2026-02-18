@@ -195,3 +195,4 @@ tree
 clear
 find
 find client
+find --help
