@@ -109,3 +109,5 @@ ls --color=auto
 touch roboto.font
 touch lato.font
 touch menlo.font
+clear
+ls --color=auto
