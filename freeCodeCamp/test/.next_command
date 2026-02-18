@@ -247,3 +247,8 @@ rm images/background.jpg
 rmdir images
 clear
 ls --color=auto
+cd client/assets
+mkdir icons
+rmdir icons
+cd ../../
+mkdir client/assets/icons
