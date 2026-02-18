@@ -325,3 +325,5 @@ cp -r website-boilerplate toms-website
 clear
 ls --color=auto
 find toms-website
+clear
+find website-boilerplate
