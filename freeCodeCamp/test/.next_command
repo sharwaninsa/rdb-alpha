@@ -241,3 +241,6 @@ find
 __vsc_prompt_cmd_original
 rmdir imafges
 rmdir images
+ls --color=auto images
+rm background.jpg
+rm images/background.jpg
