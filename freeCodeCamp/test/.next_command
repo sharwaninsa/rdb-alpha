@@ -202,3 +202,5 @@ find -name src
 clear
 find
 cd client
+__vsc_prompt_cmd_original
+mkdir assets
