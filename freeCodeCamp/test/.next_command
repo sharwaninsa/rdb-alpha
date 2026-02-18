@@ -65,3 +65,5 @@ cd has
 ls --color=auto
 more README.md
 __vsc_prompt_cmd_original
+more README.md
+ls --color=auto
